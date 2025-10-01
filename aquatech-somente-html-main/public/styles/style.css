@@ -1,0 +1,276 @@
+/* Adicionar aqui toda a estilização criada para sua aplicação. */
+
+body{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.header{
+    background-color: black;
+    border-bottom: 3px solid  #32b9cd;
+
+}
+
+.navbar{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    color: yellowgreen;
+    width: 400px;
+}
+.header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* top right bottom left */
+    padding: 0 15px;
+}
+
+.navbar a{
+    color: #e3b062;
+    text-decoration: none;
+}
+.agora a{
+    color: white;
+    font-weight: bold;
+}
+.titulo{
+    color: #32b9cd;
+}
+
+/* Header Fim */
+
+/* Banner */
+
+.banner{
+    background-image: url(../assets/imgs/bg-jelly-fish-para_outras_pags.png);
+    background-size: cover;
+    height: 500px;
+}
+
+.banner .container{
+    display: flex;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner .container span{
+    font-weight: bold;
+
+}
+
+.banner .container p{
+    color: white;
+    width: 150px;
+    font-size: 50px;
+}
+
+/* Social inicio */
+
+.social{
+    height: 400px;
+    width: 100%;
+    background-color: azure;
+}
+.social .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.boxes{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.box {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   width: 250px; 
+   flex-direction: column;
+}
+
+.box img{
+    height: 40%;
+    width: 40%;
+}
+
+.box h4{
+    color: blueviolet;
+}
+/* footer */
+
+.footer{
+    background-color: #32b9cd;
+
+}
+
+.footer .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction:column ;
+    padding: 10px 0px;
+    color: white;
+
+}
+.login .container{
+    display: flex;
+    flex-direction: column;
+     background-image: url(../assets/imgs/bg-jelly-fish-para_outras_pags.png);
+    background-size: 100%;
+   
+}
+
+
+.container .card-login{
+    display: flex;
+    background-color: whitesmoke;
+    height: 400px;
+    width: 500px;
+    align-self: center;
+    border-radius: 2%;
+    padding: 15px;
+    margin: 100px;
+    
+  
+}
+.card-login{
+    display: flex;
+    
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-login .campo {
+    display: center;
+    color: palevioletred;
+    justify-content: center;
+    align-items: center;
+    
+}
+.card-login h2{
+    display: flex;
+    color: palevioletred;
+    justify-content: center;
+    margin-top: 250px;
+}
+.card-login .botao{
+    /*display: flex;*/
+    justify-content: center;
+    align-items: center;
+    
+    margin-left: 300px;
+    margin-bottom: 180px;
+    background-color:red ;
+    color:white;
+    width: 90px;
+    height: 25px;
+    border-radius: 6px;
+}
+
+.card-login input{
+    width: 400px;
+    display: flex;
+    height: 25px;
+    border-radius:10px ;
+    border-color: #32b9cd;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.campo input:placeholder{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+.container .card-cadastro{
+    display: flex;
+    align-items: center;
+    height: 330px;
+    width: 70%;
+    justify-content: center;
+   
+    background-color: aliceblue;
+  
+}
+.card-cadastro h2{
+    text-align: center;
+    align-items: center;
+   
+    flex-direction: column;
+ 
+    
+   
+
+}
+
+.formulario input:placeholder{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.formulario .botao{
+    display: flex;
+    padding: 15px;
+    justify-content: center;
+    align-items: center;
+    margin-right: 300px;
+    margin-top: 30px;
+}
+
+.login .campo{
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+}
+
+.card-cadastro .campo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: palevioletred;
+    margin-bottom: 200px;
+    margin: 20px;
+    
+    
+
+    
+}
+.card-cadastro{
+    display: flex;
+    flex-direction: column;
+    color: palevioletred;
+    justify-content: center;
+    align-self: center;
+    align-items: center;
+    
+
+
+}
+.card-cadastro .botao{
+    color: white;
+    background-color: red;
+    justify-content: center;
+    align-self: center;
+    margin-left: 35%;
+    margin-bottom: 10px;
+}
